@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Rebuilds every graphic in this repository from design/make_assets.py.
+# Rebuilds every graphic in this repository from design/make_assets.py and design/og-card.svg.
 # Needs Python 3 (standard library only) and Inkscape 1.4. Run from anywhere: design/build.sh
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -35,5 +35,11 @@ FONTCONFIG_FILE="$PWD/$BUILD/fonts/fonts.conf" "$INKSCAPE" "$BUILD/backend-messa
   --export-type=png --export-width=1728 --export-png-color-mode=RGB_8 --export-png-compression=9 \
   --export-filename=docs/backend-messages.png
 
+# 5. The link preview card, from its own drawing, with the same fonts.
+FONTCONFIG_FILE="$PWD/$BUILD/fonts/fonts.conf" "$INKSCAPE" design/og-card.svg \
+  --export-type=png --export-width=1200 --export-height=630 --export-png-color-mode=RGB_8 --export-png-compression=9 \
+  --export-filename=public/og.png
+
 ls -l public/favicon.svg public/favicon.ico public/apple-touch-icon.png src/assets/brand/mark.svg \
-  src/assets/diagrams/backend-messages-wide.svg src/assets/diagrams/backend-messages-path-*.svg docs/backend-messages.png
+  src/assets/diagrams/backend-messages-wide.svg src/assets/diagrams/backend-messages-path-*.svg docs/backend-messages.png \
+  public/og.png

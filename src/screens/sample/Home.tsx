@@ -125,10 +125,10 @@ function FormatTable() {
 }
 
 export default function Home() {
-  usePageTitle('Multilingual pilot: a working sample');
+  usePageTitle('Multilingual pilot: a reference build');
   return (
     <div className="max-w-5xl">
-      <SampleNote title="Multilingual pilot: a working sample">
+      <SampleNote title="Multilingual pilot: a reference build">
         <p>
           A small, made-up production and traceability app with reusable localization built in: one shared setup, three screens
           moved onto it in English, Spanish and Brazilian Portuguese, and the checks and written handoff that keep it working when
@@ -191,12 +191,14 @@ export default function Home() {
         <p>
           <strong className="font-semibold">Stand-in.</strong> The API: a few serverless functions that answer the way an
           ASP.NET Core API would; no .NET code was written. The Spanish and Portuguese text: written for this sample from a
-          glossary and not reviewed by a native speaker, where yours would come from your translators. All of the data.
+          glossary and not reviewed by a native speaker; a production project would use text from its own translators. All
+          of the data.
         </p>
         <p>
-          <strong className="font-semibold">What the real milestone adds.</strong> The same work inside your codebase, with
-          the localization approach it already has: a string inventory of the agreed screens, the checks in your Azure DevOps
-          pipeline, the backend messages those screens can show, and a staging pass in three languages.{' '}
+          <strong className="font-semibold">What a production version would add.</strong> The same work inside an existing
+          codebase, with the localization approach it already has: a string inventory of the screens in scope, the checks in
+          its own pipeline (Azure DevOps in this example), the backend messages those screens can show, and a staging pass in
+          three languages.{' '}
           <Link to="/handoff" className="text-action underline underline-offset-2">
             More on the Handoff page.
           </Link>

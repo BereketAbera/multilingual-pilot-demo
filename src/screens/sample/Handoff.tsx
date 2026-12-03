@@ -222,10 +222,10 @@ const GLOSSARY: Term[] = [
 function Confirm() {
   return (
     <>
-      <span aria-hidden="true" className="ml-1 font-semibold text-tool" title="To confirm with your translators">
+      <span aria-hidden="true" className="ml-1 font-semibold text-tool" title="To confirm with a translator">
         *
       </span>
-      <span className="sr-only"> (to confirm with your translators)</span>
+      <span className="sr-only"> (to confirm with a translator)</span>
     </>
   );
 }
@@ -267,13 +267,14 @@ export default function Handoff() {
             ASP.NET Core API would: JSON, problem details with a stable <Code>code</Code> and its <Code>values</Code>, and the
             request’s language read from <Code>Accept-Language</Code>. It stores nothing, and no .NET code was written. The Spanish
             and Portuguese text was written for this sample from the glossary below and has not been reviewed by a native speaker;
-            yours would come from your translators. The app, the plant and all data are invented.
+            a production project would use text from its own translators. The app, the plant and all data are invented.
           </p>
           <p>
-            <strong className="font-semibold">What the real first milestone adds.</strong> The same work in your codebase, using
-            the localization approach it already has where practical: a count of the strings on the agreed screens on day one,
-            the checks wired into your Azure DevOps pipeline, a list of the backend messages those screens can show and who
-            translates them, a staging pass in English, Spanish and Brazilian Portuguese, and this handoff in the pull request.
+            <strong className="font-semibold">What a production version would add.</strong> The same work in an existing
+            codebase, using the localization approach it already has where practical: a count of the strings on the screens in
+            scope, the checks wired into its own pipeline (Azure DevOps in this example), a list of the backend messages those
+            screens can show and who translates them, a staging pass in English, Spanish and Brazilian Portuguese, and this
+            handoff in the pull request.
           </p>
         </div>
       </Section>
@@ -301,11 +302,11 @@ export default function Handoff() {
           <li>
             Add one entry to <Code>src/i18n/config.ts</Code>: the code, the language’s name in that language, the region used
             for dates and numbers, and the value to send as <Code>Accept-Language</Code>. The API has to know that value too:
-            here it is the list in <Code>api/_lib/culture.ts</Code>, in your app the API’s supported cultures.
+            here it is the list in <Code>api/_lib/culture.ts</Code>, in a production app the API’s supported cultures.
           </li>
           <li>
             Add the folder <Code>src/i18n/locales/&lt;code&gt;/</Code> with one file per screen. For a real language these are the
-            files your translators return. For the pseudo-locale, <Code>pnpm i18n:pseudo</Code> writes them. Files are picked up by
+            files the translators return. For the pseudo-locale, <Code>pnpm i18n:pseudo</Code> writes them. Files are picked up by
             folder; nothing else is registered.
           </li>
           <li>
@@ -391,8 +392,8 @@ export default function Handoff() {
             <Code>CustomizeProblemDetails</Code> instead of in every controller. Validation messages and model-binding messages
             (“the value is not valid”) are two separate sets and are localized separately. The request culture is read from the
             query string, then a cookie, then <Code>Accept-Language</Code>, in that order by default. The stand-in imitates these;
-            no .NET code was written for this sample, so the real milestone starts by reading how your API builds its error
-            responses today.
+            no .NET code was written for this sample, so a production version would start by reading how the real API builds
+            its error responses.
           </p>
           <p>
             <strong className="font-semibold">An API with no codes yet.</strong> ASP.NET Core’s default validation answer is a title
@@ -405,7 +406,7 @@ export default function Handoff() {
             first, then the parent, so <Code>es-MX</Code> falls back to <Code>es</Code>. Nothing uses it yet. It is there for the
             text only a server can produce: emails, exports and reports.
           </p>
-          <p>Dependencies to raise before work starts, because each one sits outside the React code:</p>
+          <p>In a real project these are the dependencies to raise before work starts, because each one sits outside the React code:</p>
           <ul className="list-disc space-y-1 pl-5">
             <li>Validation and model-binding messages produced by the API, which are two separate sets in ASP.NET Core.</li>
             <li>Business-rule errors returned as finished English sentences instead of codes.</li>
@@ -436,8 +437,8 @@ export default function Handoff() {
           </p>
           <p>
             <strong className="font-semibold">Not yet run there.</strong> That file was written for this handoff and has not been
-            run in Azure DevOps. The commands in it are the ones run locally before every commit of this sample. In your project
-            the same steps would go into the pipeline you already have, not into a new one.
+            run in Azure DevOps. The commands in it are the ones run locally before every commit of this sample. In a project
+            that already has a pipeline, the same steps would go into it, not into a new one.
           </p>
         </div>
       </Section>
@@ -467,7 +468,7 @@ export default function Handoff() {
         </Steps>
         <p className="mt-3 text-muted">
           The browser tests do steps one to four by themselves, against any deployed copy:{' '}
-          <Code wrap>BASE_URL=https://your-staging-host pnpm test:live</Code>. One check no script does: someone who speaks the
+          <Code wrap>BASE_URL=https://staging.example.com pnpm test:live</Code>. One check no script does: someone who speaks the
           language reads the three screens.
         </p>
       </Section>
@@ -509,7 +510,7 @@ export default function Handoff() {
         <p className="mb-3 text-muted">
           The terms the sample’s Spanish and Portuguese are built on. Spanish is Latin American, Portuguese is Brazilian. A term
           followed by a violet asterisk <span aria-hidden="true" className="font-semibold text-tool">*</span> was not checked
-          against a published source and is to confirm with your translators. None of it has been read by a native speaker.
+          against a published source and is to confirm with a translator. None of it has been read by a native speaker.
         </p>
         <ScrollArea className="overflow-hidden rounded-lg border border-line bg-white" label="Terms in three languages">
           <table className="w-full min-w-[40rem] border-collapse" data-testid="glossary">
@@ -540,8 +541,8 @@ export default function Handoff() {
         <ul className="mt-3 list-disc space-y-1 pl-5 text-muted">
           <li>
             Spanish keeps two dates apart: “fecha de caducidad” is the use-by date, a safety date, and “fecha de consumo
-            preferente” is the best-before date, a quality date. The sample uses the second. Which one your screens mean is a
-            question for whoever owns your labelling.
+            preferente” is the best-before date, a quality date. The sample uses the second. Which one a given screen means is a
+            question for whoever owns the product’s labelling.
           </li>
           <li>
             Spain says APPCC, “retirada” and “seguridad alimentaria” where the Americas say HACCP, “retiro” and “inocuidad”.

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="IBM Plex Sans" font-size="28" fill="#16202a">
+<!-- The link preview card, public/og.png. Drawn by design/build.sh with the IBM Plex files the app ships. -->
+<rect width="1200" height="630" fill="#f3f5f7"/>
+<rect x="65" y="57.5" width="370" height="39" rx="19.5" fill="#ffffff" stroke="#5b2dbd" stroke-width="2"/>
+<text x="83" y="84.5" font-family="IBM Plex Sans SemiBold" font-size="21.5" fill="#5b2dbd">React localization reference build</text>
+<text x="64" y="172" font-family="IBM Plex Sans SemiBold" font-size="60">Multilingual pilot: a reference build</text>
+<text x="64" y="225" fill="#4a5763">One shared setup, three screens, three languages, and the checks and</text>
+<text x="64" y="265" fill="#4a5763">handoff that keep it working.</text>
+<rect x="64" y="308" width="1072" height="202" rx="14" fill="#ffffff"/>
+<path d="M64 376H1136M64 443H1136" stroke="#d5dbe1" stroke-width="2"/>
+<g font-family="IBM Plex Sans SemiBold" fill="#0b5cab">
+<text x="92" y="352">English</text>
+<text x="92" y="419">Español</text>
+<text x="92" y="486">Português (Brasil)</text>
+</g>
+<text x="422" y="352">Nov 24, 2026</text>
+<text x="732" y="352">1,250.5 kg</text>
+<text x="930" y="352">3 shipments</text>
+<text x="422" y="419">24 nov 2026</text>
+<text x="732" y="419">1,250.5 kg</text>
+<text x="930" y="419">3 envíos</text>
+<text x="422" y="486">24 de nov. de 2026</text>
+<text x="732" y="486">1.250,5 kg</text>
+<text x="930" y="486">3 expedições</text>
+<text x="64" y="567" font-size="22.5" fill="#4a5763">Reference build by Bereket A. · fictional data</text>
+</svg>

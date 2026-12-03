@@ -1,9 +1,9 @@
-# Multilingual pilot: a working sample
+# Multilingual pilot: a reference build
 
-A small, made-up production and traceability app with reusable localization built in. It is the first milestone of a
-"make our React app multilingual" project in miniature: one shared setup, three screens moved onto it in English,
-Spanish and Brazilian Portuguese, and the checks and written handoff that keep it working when a team adds a language
-or another screen.
+Reference build: a small, made-up production and traceability app in English, Spanish and Brazilian Portuguese, built
+with React, Vite and react-i18next, with typed message keys, a lint rule against hard-coded text and a pseudo-locale.
+It is one shared localization setup, three screens moved onto it, and the checks and written handoff that keep it
+working when a team adds a language or another screen.
 
 Everything is fictional: the app (Tallyfield), the producer, the plant, and every product, lot, supplier and customer.
 
@@ -51,7 +51,7 @@ problem details, a request culture read from `Accept-Language`). No .NET code wa
 
 The Spanish and Portuguese text was written for this sample from a glossary and has not been reviewed by a native
 speaker. Terms that were not checked against a published source are marked on the Handoff page. In a real project
-the translations come from your own translators.
+the translations come from that project's own translators.
 
 Of the three libraries in the Handoff's table, only react-i18next was built and run here. The FormatJS and Lingui
 columns are from each library's documentation, read in November 2026.
@@ -141,4 +141,4 @@ as a build validation policy, so a pull request cannot complete while a check fa
   commands, listed on the Handoff page.
 - Right-to-left languages are out of scope.
 
-Sample by Bereket A. · fictional data
+Reference build by Bereket A. · fictional data

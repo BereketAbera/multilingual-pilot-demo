@@ -74,7 +74,8 @@ steps like a test script, so they are now a list, as dense as the plant screens 
 
 - The icons in the left menu. They help find a screen, headings carry none, and the status chips need theirs.
 - The four tiles at the top of Translation status. Their numbers are real and it is the page's summary.
-- The link preview image, `public/og.png`. It already shows what the sample is about.
+- The layout of the link preview image, `public/og.png`. It already shows what the sample is about. Only its words
+  changed, with the project's label; it is drawn from `design/og-card.svg`.
 
 ## Rebuilding the graphics
 
@@ -94,6 +95,7 @@ It needs Python 3, with nothing beyond the standard library, and Inkscape 1.4 (`
    `public/favicon.ico`. The phone icon is drawn at 180 pixels: `public/apple-touch-icon.png`.
 4. `design/make_assets.py fonts` unpacks the same IBM Plex files to TTF, and Inkscape draws the README's figure with
    them at twice its size: `docs/backend-messages.png`.
+5. Inkscape draws the link preview card from `design/og-card.svg` with the same fonts: `public/og.png`.
 
 Everything `design/build.sh` writes on the way goes to `design/build/`, which git ignores. To change a colour, a
 stroke or a sentence in the figure, change it in `design/make_assets.py` and run the script again.

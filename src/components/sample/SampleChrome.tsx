@@ -98,7 +98,7 @@ export function UnenabledNote() {
 export function SampleFooter() {
   return (
     <footer className="border-t border-line bg-white px-4 py-3 text-sm text-muted md:px-6">
-      Sample by Bereket A. · fictional data
+      Reference build by Bereket A. · fictional data
     </footer>
   );
 }

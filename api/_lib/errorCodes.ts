@@ -1,6 +1,6 @@
 // Every code this API can send in a problem response, and the values that travel with it.
 // contracts/api-error-codes.json mirrors this list; a test keeps the two in step.
-// In the real project the .NET API would export that JSON file as part of its build.
+// In a real project the .NET API would export that JSON file as part of its build.
 
 export type ValueKind = 'string' | 'number' | 'quantity' | 'percent' | 'date';
 

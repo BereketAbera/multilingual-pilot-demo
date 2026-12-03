@@ -1,4 +1,4 @@
-// The shapes the stand-in API sends. In the real application these come from the .NET API.
+// The shapes the stand-in API sends. In a real application these come from the .NET API.
 
 export type MassUnit = 'kilogram' | 'pound';
 export type TemperatureUnit = 'celsius' | 'fahrenheit';
